@@ -1,14 +1,11 @@
 import { useState, useEffect } from "react";
 import { Navbar, Nav, Container } from "react-bootstrap";
-import logo from '../assets/img/logo.svg';
 import navIcon1 from '../assets/img/nav-icon1.svg';
-import navIcon2 from '../assets/img/nav-icon2.svg';
 import navIcon3 from '../assets/img/nav-icon3.svg';
 import { HashLink } from 'react-router-hash-link';
 import {
   BrowserRouter as Router
 } from "react-router-dom";
-import git from "../assets/img/github.svg";
 import git2 from "../assets/img/githubsvg.svg";
 import portLogo from "../assets/img/Portfolio Logo.png";
 
@@ -54,13 +51,13 @@ export const NavBar = () => {
             <span className="navbar-text">
               <div className="social-icon">
                 <a href="https://www.linkedin.com/in/divyanshu-anand-224a8721a/" target="_blank" rel="noreferrer">
-                  <img src={navIcon1} alt="" />
+                  <img src={navIcon1} alt="LinkedIn" />
                 </a>
                 <a href="https://github.com/DAgoku29" target="_blank" rel="noreferrer">
-                  <img src={git2} alt="" className="git2-icon" />
+                  <img src={git2} alt="GitHub" className="git2-icon" />
                 </a>
                 <a href="https://www.instagram.com/_divya_ansh_29_/" target="_blank" rel="noreferrer">
-                  <img src={navIcon3} alt="" />
+                  <img src={navIcon3} alt="Instagram" />
                 </a>
               </div>
               <HashLink to='#connect'>
