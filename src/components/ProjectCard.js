@@ -1,6 +1,6 @@
 import { Col } from "react-bootstrap";
 
-export const ProjectCard = ({ title, description, imgUrl }) => {
+export const ProjectCard = ({ title, description, imgUrl, codeUrl }) => {
   return (
     <Col size={12} sm={6} md={4}>
       <div className="proj-imgbx">
@@ -10,6 +10,11 @@ export const ProjectCard = ({ title, description, imgUrl }) => {
           <span>{description}</span>
         </div>
       </div>
+      {codeUrl && (
+        <a className="project-code-link" href={codeUrl} target="_blank" rel="noopener noreferrer" aria-label={`View code for ${title}`}>
+          View code
+        </a>
+      )}
     </Col>
   )
 }
